@@ -1,0 +1,13 @@
+import streamlit as st
+st.title("Hello Streamlit!")
+st.write("Welcome to your first Streamlit application.")
+st.title("Welcome")
+st.header("Student Details")
+st.subheader("Python Course")
+st.text("This is plain text.")
+st.write("Hello World")
+st.write(100)
+st.write([10,20,30])
+st.markdown("#Student details")
+st.markdown("**S.No**")
+st.markdown("*Name*")
